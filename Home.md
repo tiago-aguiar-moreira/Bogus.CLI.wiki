@@ -1,10 +1,10 @@
-# Welcome to Bogus.CLI 🚀
+## Welcome to Bogus.CLI 🚀
 
 **Bogus.CLI** is a command-line tool based on the NuGet package [Bogus](https://github.com/bchavez/Bogus), designed to quickly and easily generate realistic fake data directly from the terminal.
 
 If you need large volumes of fake data to test your applications without relying on external sources, Bogus.CLI is the perfect solution.
 
-# Purpose
+## Purpose
 
 Bogus.CLI was created to simplify fake data generation. The goal is to help developers:
 
@@ -14,13 +14,13 @@ Bogus.CLI was created to simplify fake data generation. The goal is to help deve
 
 If this tool helps you be more productive, consider leaving a ⭐ on the repository!
 
-# Minimum Requirements
+## Minimum Requirements
 
 To use Bogus.CLI, you need to have installed:
 
 - **.NET 8.0** or higher.
 
-# Quick Installation
+## Quick Installation
 
 To install Bogus.CLI globally, run the following command:
 
@@ -28,7 +28,7 @@ To install Bogus.CLI globally, run the following command:
 dotnet tool install --global BogusCli
 ```
 
-# Basic Usage Example
+## Basic Usage Example
 
 After installation, you can start generating data immediately. A basic example:
 
