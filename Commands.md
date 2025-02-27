@@ -1,22 +1,38 @@
-Bogus.CLI provides several commands to generate realistic fake data directly from the terminal. Below is an overview of the available commands and their functions.
+Here’s a quick overview of the main commands you can use with Bogus.CLI:
 
-# list-locales
+## list-locales
 
-Displays a list of all available locales that can be used to generate data. Useful for checking which languages and regional data formats are supported.
+Lists all available locales supported by Bogus.
+
+**Usage:**
 
 ```bash
 bogus list-locales
 ```
 
-# list-datasets
+## list-datasets
 
-Lists all available datasets, such as `person`, `internet`, `date`, and more. These datasets define the types of data you can generate.
+Lists all available datasets that can be used to generate fake data.
+
+**Usage:**
 
 ```bash
 bogus list-datasets
 ```
 
-# dataset
+You can also specify a dataset name to list all properties available within that dataset:
+
+```bash
+bogus list-datasets <datasetName>
+```
+
+For example, to list all properties of the `person` dataset:
+
+```bash
+bogus list-datasets person
+```
+
+## dataset
 
 The most powerful and flexible command, allowing you to generate various types of fake data. You can specify datasets and properties, and even customize data generation with parameters.
 
